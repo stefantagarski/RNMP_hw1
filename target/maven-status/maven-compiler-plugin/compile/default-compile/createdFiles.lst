@@ -1,0 +1,12 @@
+org/myorg/quickstart/CountAggregator.class
+org/myorg/quickstart/Result1.class
+org/myorg/quickstart/FlinkKafkaProcessor$JsonParserFunction.class
+org/myorg/quickstart/Result2WindowProcessor.class
+org/myorg/quickstart/FlinkKafkaProcessor$Result1ToJsonFunction.class
+org/myorg/quickstart/Result1WindowProcessor.class
+org/myorg/quickstart/Result2.class
+org/myorg/quickstart/SensorData.class
+org/myorg/quickstart/FlinkKafkaProcessor.class
+org/myorg/quickstart/FlinkKafkaProcessor$Result2ToJsonFunction.class
+org/myorg/quickstart/StatisticsAggregator.class
+org/myorg/quickstart/StatisticsAggregator$Accumulator.class
